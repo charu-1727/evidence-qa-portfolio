@@ -1,0 +1,6 @@
+question_id,question,expected_status,gold_evidence,expected_answer,category,notes
+T01,What does this policy document describe?,answered,describes the information security management system,information security management system/ISMS,fact,ICT Institute template
+T02,How often is the stakeholder analysis updated?,answered,which will be updated annually,annually,fact,
+T03,Who is the named management representative?,not_found,,,placeholder,[MGMT_REP] is a placeholder
+T04,What will the stakeholder analysis cover at least?,answered,Customers; Users,Customers|Users|GDPR,list_split_blocks,List items are separate Word paragraphs
+T05,How often does the management team review the effectiveness of the ISMS?,answered,effectiveness of the ISMS annually,annually,fact,

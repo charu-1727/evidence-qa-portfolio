@@ -1,0 +1,86 @@
+{
+  "_comment": "Which question set runs against which document. Paths are relative to the repo root. Sets whose document is missing are skipped and reported.",
+  "sets": [
+    {
+      "name": "vendor_report_pdf",
+      "document": "eval/fixtures/vendor_report.pdf",
+      "questions": "eval/questions/vendor_report_pdf.csv",
+      "kind": "adversarial",
+      "role": "development"
+    },
+    {
+      "name": "change_policy_docx",
+      "document": "eval/fixtures/change_policy.docx",
+      "questions": "eval/questions/change_policy_docx.csv",
+      "kind": "adversarial",
+      "role": "development"
+    },
+    {
+      "name": "control_register_xlsx",
+      "document": "eval/fixtures/control_register.xlsx",
+      "questions": "eval/questions/control_register_xlsx.csv",
+      "kind": "adversarial",
+      "role": "development"
+    },
+    {
+      "name": "soa_workload_150",
+      "document": "sample_data/Statement of applicability ISO27001-2022.xlsx",
+      "questions": "eval/questions/soa_workload_150.csv",
+      "kind": "workload",
+      "role": "development"
+    },
+    {
+      "name": "soa_generalisation_50",
+      "document": "sample_data/Statement of applicability ISO27001-2022.xlsx",
+      "questions": "eval/questions/soa_generalisation_50.csv",
+      "kind": "real",
+      "role": "development"
+    },
+    {
+      "name": "soa_paraphrase_hard",
+      "document": "sample_data/Statement of applicability ISO27001-2022.xlsx",
+      "questions": "eval/questions/soa_paraphrase_hard.csv",
+      "kind": "real",
+      "role": "development"
+    },
+    {
+      "name": "sample_policy_pdf",
+      "document": "sample_data/information-security-policy-framework.pdf",
+      "questions": "eval/questions/sample_policy_pdf.csv",
+      "kind": "real",
+      "role": "development"
+    },
+    {
+      "name": "sample_policy_docx",
+      "document": "sample_data/Information security policy.docx",
+      "questions": "eval/questions/sample_policy_docx.csv",
+      "kind": "real",
+      "role": "development"
+    },
+    {
+      "name": "nist_csf_pdf",
+      "document": "sample_data/NIST.CSWP.29.pdf",
+      "questions": "eval/questions/nist_csf_pdf.csv",
+      "kind": "real",
+      "role": "development"
+    },
+    {
+      "name": "holdout_remote_access_pdf",
+      "document": "eval/holdout/docs/holdout_remote_access_policy.pdf",
+      "questions": "eval/holdout/questions/holdout_remote_access_pdf.csv",
+      "kind": "holdout"
+    },
+    {
+      "name": "holdout_business_continuity_docx",
+      "document": "eval/holdout/docs/holdout_business_continuity_plan.docx",
+      "questions": "eval/holdout/questions/holdout_business_continuity_docx.csv",
+      "kind": "holdout"
+    },
+    {
+      "name": "holdout_asset_inventory_xlsx",
+      "document": "eval/holdout/docs/holdout_asset_inventory.xlsx",
+      "questions": "eval/holdout/questions/holdout_asset_inventory_xlsx.csv",
+      "kind": "holdout"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evidence QA</title>
+<style>
+  :root { --bg:#f7f7f5; --card:#fff; --ink:#1d1d1b; --muted:#6b6b66; --line:#e3e2dc; --accent:#1f5f8b;
+          --ok:#1e7a46; --warn:#a15c00; --bad:#b3261e; --mark:#ffe58a; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161615; --card:#1f1f1d; --ink:#ecebe6; --muted:#a3a29b;
+          --line:#34332f; --accent:#6fb0de; --ok:#5cc28a; --warn:#e0a24a; --bad:#ef7b72; --mark:#7a6420; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font-size: 22px; margin: 0 0 2px; } h2 { font-size: 16px; margin: 0 0 12px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+  .row { display:flex; gap:10px; flex-wrap: wrap; align-items: center; }
+  input[type=text], select, input[type=number] { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px;
+          background: var(--bg); color: var(--ink); }
+  input[type=text] { flex: 1; min-width: 240px; }
+  button { font: inherit; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; }
+  button.secondary { background: transparent; color: var(--accent); }
+  button:disabled { opacity: .5; cursor: default; }
+  .muted { color: var(--muted); font-size: 13px; }
+  .badge { display:inline-block; padding: 1px 8px; border-radius: 99px; font-size: 12px; font-weight: 600; border: 1px solid currentColor; }
+  .answered { color: var(--ok); } .not_found { color: var(--muted); } .needs_review { color: var(--warn); } .error { color: var(--bad); } .pending { color: var(--muted); }
+  .warn { color: var(--warn); font-size: 13px; }
+  .answer { font-size: 17px; margin: 10px 0; }
+  .cite { border-left: 3px solid var(--accent); padding: 6px 10px; margin: 8px 0; background: var(--bg); border-radius: 0 8px 8px 0; }
+  mark { background: var(--mark); color: inherit; padding: 0 1px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  .bar { height: 8px; background: var(--line); border-radius: 99px; overflow: hidden; margin: 10px 0; }
+  .bar > div { height: 100%; background: var(--accent); width: 0; transition: width .3s; }
+  .stats { display:flex; gap: 18px; flex-wrap: wrap; font-size: 13px; }
+  .stats b { font-size: 15px; display:block; }
+  details summary { cursor: pointer; color: var(--accent); font-size: 13px; margin-top: 8px; }
+  img.page { max-width: min(100%, 720px); border: 1px solid var(--line); border-radius: 6px; margin-top: 8px; }
+  .hidden { display: none; }
+  .scroll { max-height: 460px; overflow: auto; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Evidence QA</h1>
+  <p class="sub">Ask questions about a compliance document. Every answer is backed by a verified quote from the source, or it says the document does not state it.</p>
+
+  <section class="card">
+    <h2>1 · Evidence document</h2>
+    <div class="row">
+      <input id="docFile" type="file" accept=".pdf,.docx,.xlsx">
+      <button id="uploadBtn">Upload</button>
+      <select id="docList" title="Previously uploaded"></select>
+    </div>
+    <div id="docInfo" class="muted" style="margin-top:10px"></div>
+    <details id="recordsBox" class="hidden"><summary>Inspect extracted records</summary><div id="records" class="scroll"></div></details>
+  </section>
+
+  <section class="card">
+    <h2>2 · Model backend</h2>
+    <div class="row">
+      <select id="provider"></select>
+      <input id="model" type="text" placeholder="model (leave empty for the configured default)" style="max-width:340px">
+    </div>
+    <div id="providerHint" class="muted" style="margin-top:6px"></div>
+  </section>
+
+  <section class="card">
+    <h2>3 · Ask one question</h2>
+    <div class="row">
+      <input id="question" type="text" placeholder="e.g. Who must approve production changes?">
+      <button id="askBtn">Ask</button>
+    </div>
+    <div id="answer"></div>
+  </section>
+
+  <section class="card">
+    <h2>4 · Batch questions</h2>
+    <p class="muted" style="margin-top:0">CSV or XLSX with a <code>question</code> column. Other columns are kept in the export. Progress is saved as it goes: refreshing the page or restarting the server does not lose answered rows.</p>
+    <div class="row">
+      <input id="batchFile" type="file" accept=".csv,.xlsx">
+      <label class="muted">parallel <input id="concurrency" type="number" min="1" max="32" style="width:70px" placeholder="auto"></label>
+      <button id="batchBtn">Run batch</button>
+      <button id="cancelBtn" class="secondary hidden">Cancel</button>
+      <button id="resumeBtn" class="secondary hidden">Resume</button>
+    </div>
+    <div id="batch" class="hidden">
+      <div class="bar"><div id="barFill"></div></div>
+      <div class="stats" id="stats"></div>
+      <div class="row" style="margin-top:10px">
+        <a id="csvLink"><button class="secondary">Export CSV</button></a>
+        <a id="xlsxLink"><button class="secondary">Export XLSX</button></a>
+      </div>
+      <div class="scroll" style="margin-top:10px"><table id="rows"></table></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const state = { doc: null, job: null, poll: null, providers: [] };
+const save = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+const load = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+async function api(path, opts = {}) {
+  const res = await fetch(path, opts);
+  const body = res.headers.get("content-type")?.includes("json") ? await res.json() : await res.text();
+  if (!res.ok) throw new Error(body.detail || body || res.statusText);
+  return body;
+}
+
+function badge(status) { return `<span class="badge ${status}">${esc(status.replace("_", " "))}</span>`; }
+
+function highlight(text, span) {
+  if (!span) return esc(text);
+  return esc(text.slice(0, span[0])) + "<mark>" + esc(text.slice(span[0], span[1])) + "</mark>" + esc(text.slice(span[1]));
+}
+
+// ---------- documents ----------
+async function refreshDocs(selectId) {
+  const docs = await api("/api/documents");
+  $("docList").innerHTML = `<option value="">previous uploads…</option>` +
+    docs.map(d => `<option value="${d.id}">${esc(d.name)}</option>`).join("");
+  if (selectId) $("docList").value = selectId;
+}
+
+function showDoc(doc) {
+  state.doc = doc; save("doc", doc.id);
+  const r = doc.report || {};
+  const bits = [`<b>${esc(doc.name)}</b> · ${doc.records ?? r.records} records`];
+  if (r.pages) bits.push(`${r.pages} pages`);
+  if (r.tables) bits.push(`${r.tables} tables`);
+  if (r.sheets?.length) bits.push(`sheets: ${r.sheets.map(esc).join(", ")}`);
+  if (doc.retrieval) bits.push(doc.retrieval);
+  $("docInfo").innerHTML = bits.join(" · ") + (r.warnings || []).map(w => `<div class="warn">⚠ ${esc(w)}</div>`).join("");
+  $("recordsBox").classList.remove("hidden");
+  $("records").innerHTML = "";
+}
+
+$("uploadBtn").onclick = async () => {
+  const f = $("docFile").files[0]; if (!f) return;
+  $("uploadBtn").disabled = true; $("docInfo").textContent = "Extracting and indexing…";
+  try {
+    const fd = new FormData(); fd.append("file", f);
+    const doc = await api("/api/documents", { method: "POST", body: fd });
+    showDoc(doc); refreshDocs(doc.id);
+  } catch (e) { $("docInfo").innerHTML = `<span class="error">${esc(e.message)}</span>`; }
+  $("uploadBtn").disabled = false;
+};
+
+$("docList").onchange = async () => {
+  const id = $("docList").value; if (!id) return;
+  const doc = await api(`/api/documents/${id}`); showDoc(doc);
+};
+
+$("recordsBox").addEventListener("toggle", async () => {
+  if (!$("recordsBox").open || $("records").innerHTML) return;
+  const recs = await api(`/api/documents/${state.doc.id}/records?limit=200`);
+  $("records").innerHTML = `<table><tr><th>Location</th><th>Text</th></tr>` +
+    recs.map(r => `<tr><td>${esc(r.location)}</td><td>${esc(r.text)}</td></tr>`).join("") + "</table>";
+});
+
+// ---------- providers ----------
+async function loadProviders() {
+  const p = await api("/api/providers");
+  state.providers = p.providers;
+  $("provider").innerHTML = ["local", "hosted"].map(group =>
+    `<optgroup label="${group === "local" ? "Local / air-gapped" : "Hosted API"}">` +
+    p.providers.filter(x => x.local === (group === "local")).map(x =>
+      `<option value="${x.name}" ${x.configured ? "" : "disabled"}>${esc(x.label)} — ${esc(x.model)}${x.configured ? "" : " (" + esc(x.hint) + ")"}</option>`
+    ).join("") + "</optgroup>").join("");
+  $("provider").value = load("provider") || p.default;
+  $("providerHint").textContent = `Embeddings for retrieval: ${p.embeddings}. Add keys or change models in .env; restart to apply.`;
+}
+$("provider").onchange = () => save("provider", $("provider").value);
+
+// ---------- single question ----------
+function renderAnswer(r) {
+  const t = r.timings_ms || {};
+  let html = `<div style="margin-top:14px">${badge(r.status)} <span class="muted">${esc(r.provider)} · ${esc(r.model)} · ${Math.round(t.total || 0)} ms (retrieval ${Math.round(t.retrieval || 0)}, model ${Math.round(t.generation || 0)})</span></div>`;
+  if (r.status === "answered") html += `<div class="answer">${esc(r.answer)}</div>`;
+  else if (r.status === "not_found") html += `<div class="answer muted">${esc(r.answer)}</div>`;
+  else if (r.status === "needs_review") html += `<div class="answer">Could not verify an answer in the document.</div><div class="warn">Unverified model output (for review only): ${esc(r.model_answer)}</div>`;
+  else html += `<div class="error">${esc(r.error)}</div>`;
+  (r.citations || []).forEach((c, i) => {
+    const d = c.location_detail || {};
+    const view = d.page && state.doc?.file_type === "pdf"
+      ? `<button class="secondary" style="padding:2px 8px;font-size:12px" onclick="showPage(this, ${d.page}, ${i})">view page</button>` : "";
+    html += `<div class="cite"><div><b>${esc(c.location)}</b> ${c.verified ? "" : '<span class="warn">(quote not verified)</span>'} ${view}</div>
+      <div>${highlight(c.evidence_text, c.span)}</div><div class="page-slot"></div></div>`;
+  });
+  if (r.notes?.length) html += `<div class="muted">Notes: ${r.notes.map(esc).join(" · ")}</div>`;
+  html += `<details><summary>Retrieval trace (${(r.retrieved || []).length} records sent to the model)</summary><table>
+    <tr><th>#</th><th>Location</th><th>Signals (rank)</th><th>Text</th></tr>` +
+    (r.retrieved || []).map(h => `<tr><td>${h.rank}</td><td>${esc(h.location)}</td><td>${esc(Object.entries(h.signals).map(([k, v]) => k + " " + (v ?? "–")).join(", "))}</td><td>${esc(h.text.slice(0, 220))}</td></tr>`).join("") + `</table></details>`;
+  $("answer").innerHTML = html;
+  state.lastAnswer = r;
+}
+
+window.showPage = (btn, page, i) => {
+  const c = state.lastAnswer.citations[i];
+  const bbox = (c.location_detail.bbox || []).join(",");
+  const slot = btn.closest(".cite").querySelector(".page-slot");
+  slot.innerHTML = `<img class="page" alt="page ${page}" src="/api/documents/${state.doc.id}/page/${page}.png?quote=${encodeURIComponent(c.quote)}&bbox=${bbox}">`;
+};
+
+$("askBtn").onclick = async () => {
+  if (!state.doc) { $("answer").innerHTML = `<p class="warn">Upload a document first.</p>`; return; }
+  const q = $("question").value.trim(); if (!q) return;
+  $("askBtn").disabled = true; $("answer").innerHTML = `<p class="muted">Retrieving evidence and asking the model…</p>`;
+  try {
+    const r = await api("/api/ask", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ document_id: state.doc.id, question: q, provider: $("provider").value, model: $("model").value || null }) });
+    renderAnswer(r);
+  } catch (e) { $("answer").innerHTML = `<p class="error">${esc(e.message)}</p>`; }
+  $("askBtn").disabled = false;
+};
+$("question").addEventListener("keydown", e => { if (e.key === "Enter") $("askBtn").click(); });
+
+// ---------- batch ----------
+function fmtSecs(s) { if (s == null) return "–"; s = Math.round(s); return s >= 60 ? `${Math.floor(s / 60)}m ${s % 60}s` : `${s}s`; }
+
+function renderJob(j) {
+  $("batch").classList.remove("hidden");
+  const pct = j.total ? (100 * j.done / j.total) : 0;
+  $("barFill").style.width = pct + "%";
+  const c = j.counts || {};
+  $("stats").innerHTML = [
+    ["Progress", `${j.done} / ${j.total}`], ["Status", j.status],
+    ["Answered", c.answered || 0], ["Not found", c.not_found || 0], ["Needs review", c.needs_review || 0], ["Errors", c.error || 0],
+    ["Wall time", fmtSecs(j.wall_seconds)], ["Throughput", j.throughput_qps ? (j.throughput_qps * 60).toFixed(1) + " q/min" : "–"],
+    ["p50 / p95", j.latency_p50_ms ? `${(j.latency_p50_ms / 1000).toFixed(1)}s / ${(j.latency_p95_ms / 1000).toFixed(1)}s` : "–"],
+    ["ETA", fmtSecs(j.eta_seconds)], ["Model", `${j.provider} · ${j.model} ×${j.concurrency}`],
+  ].map(([k, v]) => `<div><span class="muted">${k}</span><b>${esc(v)}</b></div>`).join("");
+  $("csvLink").href = `/api/jobs/${j.id}/export.csv`;
+  $("xlsxLink").href = `/api/jobs/${j.id}/export.xlsx`;
+  const running = j.status === "running" || j.status === "queued";
+  $("cancelBtn").classList.toggle("hidden", !running);
+  $("resumeBtn").classList.toggle("hidden", running || !(c.pending > 0));
+  if (j.rows) {
+    $("rows").innerHTML = `<tr><th>#</th><th>Question</th><th>Status</th><th>Answer</th><th>Citation</th></tr>` +
+      j.rows.map(r => {
+        const res = r.result || {};
+        const cite = (res.citations || []).map(x => esc(x.location)).join("<br>");
+        return `<tr><td>${r.idx + 1}</td><td>${esc(r.question)}</td><td>${badge(r.status)}${r.from_cache ? ' <span class="muted">cached</span>' : ""}</td>
+          <td>${esc(res.status === "answered" ? res.answer : (res.error || ""))}</td><td>${cite}</td></tr>`;
+      }).join("");
+  }
+  return running;
+}
+
+async function pollJob(id) {
+  clearTimeout(state.poll);
+  try {
+    const j = await api(`/api/jobs/${id}?rows=true`);
+    state.job = j; save("job", id);
+    if (renderJob(j)) state.poll = setTimeout(() => pollJob(id), 1500);
+  } catch (e) { $("stats").innerHTML = `<span class="error">${esc(e.message)}</span>`; }
+}
+
+$("batchBtn").onclick = async () => {
+  if (!state.doc) { alertBox("Upload a document first."); return; }
+  const f = $("batchFile").files[0]; if (!f) return;
+  const fd = new FormData();
+  fd.append("file", f); fd.append("document_id", state.doc.id);
+  fd.append("provider", $("provider").value); fd.append("model", $("model").value || "");
+  if ($("concurrency").value) fd.append("concurrency", $("concurrency").value);
+  $("batchBtn").disabled = true;
+  try { const j = await api("/api/jobs", { method: "POST", body: fd }); pollJob(j.id); }
+  catch (e) { $("batch").classList.remove("hidden"); $("stats").innerHTML = `<span class="error">${esc(e.message)}</span>`; }
+  $("batchBtn").disabled = false;
+};
+function alertBox(msg) { $("batch").classList.remove("hidden"); $("stats").innerHTML = `<span class="warn">${esc(msg)}</span>`; }
+$("cancelBtn").onclick = async () => { await api(`/api/jobs/${state.job.id}/cancel`, { method: "POST" }); pollJob(state.job.id); };
+$("resumeBtn").onclick = async () => { await api(`/api/jobs/${state.job.id}/resume`, { method: "POST" }); pollJob(state.job.id); };
+
+// ---------- boot: restore the last document and batch after a refresh ----------
+(async () => {
+  await loadProviders();
+  const docId = load("doc");
+  await refreshDocs(docId);
+  if (docId) { try { showDoc(await api(`/api/documents/${docId}`)); } catch (e) {} }
+  const jobId = load("job");
+  if (jobId) pollJob(jobId);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+data/
+eval/results/tmp/
+
+# SANS policy (All Rights Reserved): fetched, not committed. See eval/holdout/README.md
+eval/holdout/docs/holdout_remote_access_policy.pdf

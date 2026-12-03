@@ -1,0 +1,21 @@
+question_id,question,expected_status,gold_evidence,expected_answer,category,notes
+H01,Which control is about background checks on job candidates?,answered,Nr. (A): 6.1 |,6.1,paraphrase_hard,Topic: Screening
+H02,Which control deals with employees working from home?,answered,Nr. (A): 6.7 |,6.7,paraphrase_hard,Topic: Remote working
+H03,Which control covers protecting cables from being tapped or damaged?,answered,Nr. (A): 7.12 |,7.12,paraphrase_hard,Topic: Cabling security
+H04,Which control is about keeping system clocks in sync?,answered,Nr. (A): 8.17 |,8.17,paraphrase_hard,Topic: Clock synchronization
+H05,Which control deals with antivirus protection?,answered,Nr. (A): 8.7 |,8.7,paraphrase_hard,Topic: Protection against malware
+H06,Which control requires staff to lock their screens and tidy their desks?,answered,Nr. (A): 7.7 |,7.7,paraphrase_hard,Topic: Clear desk and clear screen
+H07,Which control covers safely wiping old laptops before they are thrown away?,answered,Nr. (A): 7.14 |,7.14,paraphrase_hard,Topic: Secure disposal or re-use of equipment
+H08,Which control covers patching known software weaknesses?,answered,Nr. (A): 8.8 |,8.8,paraphrase_hard,Topic: Management of technical vulnerabilities
+H09,Which control is about CCTV and watching the premises?,answered,Nr. (A): 7.4 |,7.4,paraphrase_hard,Topic: Physical security monitoring
+H10,Which control covers NDAs?,answered,Nr. (A): 6.6 |,6.6,paraphrase_hard,Topic: Confidentiality or non-disclosure agreements
+H11,Which control covers what happens when someone leaves the company?,answered,Nr. (A): 6.5 |,6.5,paraphrase_hard,Topic: Responsibilities after termination or change of employment
+H12,Which control is about stopping sensitive data from leaking out?,answered,Nr. (A): 8.12 |,8.12,paraphrase_hard,Topic: Data leakage prevention
+H13,Which control deals with blocking access to malicious websites?,answered,Nr. (A): 8.23 |,8.23,paraphrase_hard,Topic: Web filtering
+H14,Which control covers keeping dev and prod environments apart?,answered,Nr. (A): 8.31 |,8.31,paraphrase_hard,Topic: Separation of development test and production
+H15,Which control is about hiding personal data in test datasets?,answered,Nr. (A): 8.11 |,8.11,paraphrase_hard,Topic: Data masking
+H16,Which control covers encryption?,answered,Nr. (A): 8.24 |,8.24,paraphrase_hard,Topic: Use of cryptography
+H17,Which control is about having spare capacity so systems do not run out of resources?,answered,Nr. (A): 8.6 |,8.6,paraphrase_hard,Topic: Capacity management
+H18,Which control covers staff reporting suspicious activity they notice?,answered,Nr. (A): 6.8 |,6.8,paraphrase_hard,Topic: Information security event reporting
+H19,Which control is about collecting forensic evidence after an incident?,answered,Nr. (A): 5.28 |,5.28,paraphrase_hard,Topic: Collection of evidence
+H20,Which control covers power supply and air conditioning failures?,answered,Nr. (A): 7.11 |,7.11,paraphrase_hard,Topic: Supporting utilities

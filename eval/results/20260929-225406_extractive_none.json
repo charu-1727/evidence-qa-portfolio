@@ -1,0 +1,112 @@
+{
+  "stamp": "20260929-225406",
+  "provider": "extractive",
+  "model": "none",
+  "label": "HOLDOUT floor",
+  "prompt_version": "v2.3",
+  "concurrency": 8,
+  "local": true,
+  "sets": {
+    "holdout_remote_access_pdf": {
+      "kind": "holdout",
+      "questions": 10,
+      "pass": 6,
+      "answerable": 8,
+      "answerable_pass": 4,
+      "answer_rate": "7/8",
+      "answer_correct": 4,
+      "citation_correct": 5,
+      "citation_precision_mean": 0.714,
+      "unanswerable": 2,
+      "abstain_correct": 2,
+      "hallucinated_answers": 0,
+      "retrieval_recall@6": "8/8",
+      "failure_stages": {
+        "wrong_answer": 3,
+        "false_abstain": 1
+      },
+      "errors": 0,
+      "latency_p50_ms": 4,
+      "latency_p95_ms": 6,
+      "wall_seconds": 0.0,
+      "throughput_qps": 924.129,
+      "concurrency": 8,
+      "unique_questions": 10
+    },
+    "holdout_business_continuity_docx": {
+      "kind": "holdout",
+      "questions": 10,
+      "pass": 2,
+      "answerable": 7,
+      "answerable_pass": 1,
+      "answer_rate": "3/7",
+      "answer_correct": 1,
+      "citation_correct": 1,
+      "citation_precision_mean": 0.333,
+      "unanswerable": 3,
+      "abstain_correct": 1,
+      "hallucinated_answers": 2,
+      "retrieval_recall@6": "7/7",
+      "failure_stages": {
+        "wrong_answer": 2,
+        "false_abstain": 4,
+        "hallucinated_answer": 2
+      },
+      "errors": 0,
+      "latency_p50_ms": 3,
+      "latency_p95_ms": 5,
+      "wall_seconds": 0.0,
+      "throughput_qps": 1169.785,
+      "concurrency": 8,
+      "unique_questions": 10
+    },
+    "holdout_asset_inventory_xlsx": {
+      "kind": "holdout",
+      "questions": 10,
+      "pass": 3,
+      "answerable": 7,
+      "answerable_pass": 2,
+      "answer_rate": "7/7",
+      "answer_correct": 2,
+      "citation_correct": 4,
+      "citation_precision_mean": 0.571,
+      "unanswerable": 3,
+      "abstain_correct": 1,
+      "hallucinated_answers": 2,
+      "retrieval_recall@6": "6/7",
+      "failure_stages": {
+        "wrong_answer": 5,
+        "hallucinated_answer": 2
+      },
+      "errors": 0,
+      "latency_p50_ms": 1,
+      "latency_p95_ms": 4,
+      "wall_seconds": 0.0,
+      "throughput_qps": 1204.565,
+      "concurrency": 8,
+      "unique_questions": 10
+    }
+  },
+  "overall": {
+    "questions": 30,
+    "pass": 11,
+    "answerable": 22,
+    "answerable_pass": 7,
+    "answer_rate": "17/22",
+    "answer_correct": 7,
+    "citation_correct": 10,
+    "citation_precision_mean": 0.588,
+    "unanswerable": 8,
+    "abstain_correct": 4,
+    "hallucinated_answers": 4,
+    "retrieval_recall@6": "21/22",
+    "failure_stages": {
+      "wrong_answer": 10,
+      "false_abstain": 5,
+      "hallucinated_answer": 4
+    },
+    "errors": 0,
+    "latency_p50_ms": 3,
+    "latency_p95_ms": 6
+  }
+}

@@ -1,0 +1,4 @@
+question_id,question,expected_status,gold_evidence,expected_answer,category,notes
+R01,What is the re-issue date of the Information Security Policy Framework?,answered,Re-Issue Date: 26 May 2023,26 May 2023,fact,Public HMPPS policy PDF
+R02,What is the implementation date of the Policy Framework?,answered,Implementation Date: 29 January 2020,29 January 2020,fact,"Same page, different date"
+R03,What was this organization's 2025 revenue?,not_found,,,abstention,

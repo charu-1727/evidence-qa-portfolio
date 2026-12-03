@@ -1,0 +1,51 @@
+question_id,question,expected_status,gold_evidence,expected_answer,category,notes
+P001,Which ISO 27001 control covers secure coding?,answered,Nr. (A): 8.28 |,8.28,no_identifier,"question names the topic, not the number"
+P002,Which ISO 27001 control covers information deletion?,answered,Nr. (A): 8.10 |,8.10,no_identifier,"question names the topic, not the number"
+P003,Which ISO 27001 control covers privileged access rights?,answered,Nr. (A): 8.2 |,8.2,no_identifier,"question names the topic, not the number"
+P004,Which ISO 27001 control covers monitoring activities?,answered,Nr. (A): 8.16 |,8.16,no_identifier,"question names the topic, not the number"
+P005,"Which ISO 27001 control covers separation of development, test and production environments?",answered,Nr. (A): 8.31 |,8.31,no_identifier,"question names the topic, not the number"
+P006,Which ISO 27001 control covers configuration management?,answered,Nr. (A): 8.9 |,8.9,no_identifier,"question names the topic, not the number"
+P007,Which ISO 27001 control covers security of network services?,answered,Nr. (A): 8.21 |,8.21,no_identifier,"question names the topic, not the number"
+P008,Which ISO 27001 control covers use of cryptography?,answered,Nr. (A): 8.24 |,8.24,no_identifier,"question names the topic, not the number"
+P009,Which ISO 27001 control covers access to source code?,answered,Nr. (A): 8.4 |,8.4,no_identifier,"question names the topic, not the number"
+P010,Which ISO 27001 control covers information backup?,answered,Nr. (A): 8.13 |,8.13,no_identifier,"question names the topic, not the number"
+P011,Which ISO 27001 control covers protection against malware?,answered,Nr. (A): 8.7 |,8.7,no_identifier,"question names the topic, not the number"
+P012,Which ISO 27001 control covers application security requirements?,answered,Nr. (A): 8.26 |,8.26,no_identifier,"question names the topic, not the number"
+P013,Which ISO 27001 control covers secure development lifecycle?,answered,Nr. (A): 8.25 |,8.25,no_identifier,"question names the topic, not the number"
+P014,Which ISO 27001 control covers data leakage prevention?,answered,Nr. (A): 8.12 |,8.12,no_identifier,"question names the topic, not the number"
+P015,Which ISO 27001 control covers capacity management?,answered,Nr. (A): 8.6 |,8.6,no_identifier,"question names the topic, not the number"
+P016,Which ISO 27001 control covers clock synchronization?,answered,Nr. (A): 8.17 |,8.17,no_identifier,"question names the topic, not the number"
+P017,Which ISO 27001 control covers secure system architecture and engineering principles?,answered,Nr. (A): 8.27 |,8.27,no_identifier,"question names the topic, not the number"
+P018,Which ISO 27001 control covers information access restriction?,answered,Nr. (A): 8.3 |,8.3,no_identifier,"question names the topic, not the number"
+P019,Which ISO 27001 control covers logging?,answered,Nr. (A): 8.15 |,8.15,no_identifier,"question names the topic, not the number"
+P020,Which ISO 27001 control covers protection of information systems during audit testing?,answered,Nr. (A): 8.34 |,8.34,no_identifier,"question names the topic, not the number"
+P021,Which ISO 27001 control covers outsourced development?,answered,Nr. (A): 8.30 |,8.30,no_identifier,"question names the topic, not the number"
+P022,Which ISO 27001 control covers networks security?,answered,Nr. (A): 8.20 |,8.20,no_identifier,"question names the topic, not the number"
+P023,Which ISO 27001 control covers test information?,answered,Nr. (A): 8.33 |,8.33,no_identifier,"question names the topic, not the number"
+P024,Which ISO 27001 control covers data masking?,answered,Nr. (A): 8.11 |,8.11,no_identifier,"question names the topic, not the number"
+P025,Which ISO 27001 control covers redundancy of information processing facilities?,answered,Nr. (A): 8.14 |,8.14,no_identifier,"question names the topic, not the number"
+P026,Which ISO 27001 control covers installation of software on operational systems?,answered,Nr. (A): 8.19 |,8.19,no_identifier,"question names the topic, not the number"
+P027,Which ISO 27001 control covers use of privileged utility programs?,answered,Nr. (A): 8.18 |,8.18,no_identifier,"question names the topic, not the number"
+P028,Which ISO 27001 control covers management of technical vulnerabilities?,answered,Nr. (A): 8.8 |,8.8,no_identifier,"question names the topic, not the number"
+P029,Which ISO 27001 control covers web filtering?,answered,Nr. (A): 8.23 |,8.23,no_identifier,"question names the topic, not the number"
+P030,Which ISO 27001 control covers secure authentication?,answered,Nr. (A): 8.5 |,8.5,no_identifier,"question names the topic, not the number"
+A001,What is the topic of Annex A control A.8.13?,answered,Nr. (A): 8.13 |,Information backup,annex_a_notation,sheet stores bare numbers
+A002,What is the topic of Annex A control A.8.14?,answered,Nr. (A): 8.14 |,Redundancy of information processing facilities,annex_a_notation,sheet stores bare numbers
+A003,What is the topic of Annex A control A.7.2?,answered,Nr. (A): 7.2 |,Physical entry,annex_a_notation,sheet stores bare numbers
+A004,What is the topic of Annex A control A.5.23?,answered,Nr. (A): 5.23 |,Information security for use of cloud services,annex_a_notation,sheet stores bare numbers
+A005,What is the topic of Annex A control A.8.15?,answered,Nr. (A): 8.15 |,Logging,annex_a_notation,sheet stores bare numbers
+A006,What is the topic of Annex A control A.5.18?,answered,Nr. (A): 5.18 |,Access rights,annex_a_notation,sheet stores bare numbers
+A007,What is the topic of Annex A control A.7.5?,answered,Nr. (A): 7.5 |,Protecting against physical and environmental threats,annex_a_notation,sheet stores bare numbers
+A008,What is the topic of Annex A control A.5.13?,answered,Nr. (A): 5.13 |,Labelling of information,annex_a_notation,sheet stores bare numbers
+A009,What is the topic of Annex A control A.8.32?,answered,Nr. (A): 8.32 |,Change management,annex_a_notation,sheet stores bare numbers
+A010,What is the topic of Annex A control A.5.19?,answered,Nr. (A): 5.19 |,Information security in supplier relationships,annex_a_notation,sheet stores bare numbers
+A011,What is the topic of Annex A control A.8.4?,answered,Nr. (A): 8.4 |,Access to source code,annex_a_notation,sheet stores bare numbers
+A012,What is the topic of Annex A control A.6.1?,answered,Nr. (A): 6.1 |,Screening,annex_a_notation,sheet stores bare numbers
+A013,What is the topic of Annex A control A.7.14?,answered,Nr. (A): 7.14 |,Secure disposal or re-use of equipment,annex_a_notation,sheet stores bare numbers
+A014,What is the topic of Annex A control A.8.3?,answered,Nr. (A): 8.3 |,Information access restriction,annex_a_notation,sheet stores bare numbers
+A015,What is the topic of Annex A control A.7.8?,answered,Nr. (A): 7.8 |,Equipment siting and protection,annex_a_notation,sheet stores bare numbers
+A016,What is the topic of Annex A control A.5.31?,answered,Nr. (A): 5.31 |,"Legal, statutory, regulatory and contractual requirements",annex_a_notation,sheet stores bare numbers
+A017,What is the topic of Annex A control A.8.22?,answered,Nr. (A): 8.22 |,Segregation in networks,annex_a_notation,sheet stores bare numbers
+A018,What is the topic of Annex A control A.8.25?,answered,Nr. (A): 8.25 |,Secure development lifecycle,annex_a_notation,sheet stores bare numbers
+A019,What is the topic of Annex A control A.7.7?,answered,Nr. (A): 7.7 |,Clear desk and clear screen,annex_a_notation,sheet stores bare numbers
+A020,What is the topic of Annex A control A.8.12?,answered,Nr. (A): 8.12 |,Data leakage prevention,annex_a_notation,sheet stores bare numbers

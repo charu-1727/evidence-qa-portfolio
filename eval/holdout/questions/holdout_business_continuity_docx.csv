@@ -1,0 +1,11 @@
+question_id,question,expected_status,gold_evidence,expected_answer,category,expected_location,notes
+B01,What are the objectives of the business continuity plan?,answered,continuity of essential business processes||Minimize operational disruption||recovery framework||safety of all employees||legal and regulatory requirements,continuity|disruption|recovery framework|safety|legal,list,Section 1 Objectives of the Plan,Five consecutive Normal-style paragraphs (not list-styled)
+B02,What action is taken if the CRM system is unavailable?,answered,Enable cloud-based backup system,cloud-based backup,table,Section 4.2 Unavailability of Systems table,
+B03,Who is responsible for activating the interim arrangement if the Finance Lead is unavailable?,answered,External accounting firm to step in temporarily,CFO,table_status,Section 4.3 Unavailability of People table,
+B04,What is the recovery time for the email servers?,not_found,,,status_placeholder,,Recovery Time cell is the placeholder [Time]
+B05,Within how many hours must critical IT services be restored after a fire?,answered,critical IT services within 3 hours,3 hours/three hours,fact,Section 5.1 Fire or Physical Disaster,
+B06,Who is the Plan Owner?,answered,Ensure IT systems are recovered||Coordinate non-IT related recovery efforts,IT Manager|Business Manager,conflict,Sections 2.1 and 2.2 tables,Two different Plan Owners (IT Recovery Team and Business Recovery Team); both must be surfaced
+B07,Are the IT Manager's duties delegated to the Head of Operations when the IT Manager is unavailable?,answered,Delegate responsibilities to IT Support Lead,IT Support Lead,negation,Section 4.3 Unavailability of People table,Head of Operations activates; duties go to the IT Support Lead
+B08,What is the recovery point objective (RPO) for customer data?,not_found,,,missing,,
+B09,How often must the business impact analysis be updated?,not_found,,,missing_near_miss,,Only the plan's review frequency (annually) is stated
+B10,How often is the plan reviewed?,answered,Frequency of Review: Annually,annually|activation,descriptive,Section 7 Review and Maintenance,

@@ -1,0 +1,151 @@
+question_id,question,expected_status,gold_evidence,expected_answer,category,notes
+T001,What is the topic of ISO 27001 control 5.1?,answered,Nr. (A): 5.1 |,Policies for information security,topic_lookup,
+T002,What is the topic of ISO 27001 control 5.2?,answered,Nr. (A): 5.2 |,Information security roles and responsibilities,topic_lookup,
+T003,What is the topic of ISO 27001 control 5.3?,answered,Nr. (A): 5.3 |,Segregation of duties,topic_lookup,
+T004,What is the topic of ISO 27001 control 5.4?,answered,Nr. (A): 5.4 |,Management responsibilities,topic_lookup,
+T005,What is the topic of ISO 27001 control 5.5?,answered,Nr. (A): 5.5 |,Contact with authorities,topic_lookup,
+T006,What is the topic of ISO 27001 control 5.6?,answered,Nr. (A): 5.6 |,Contact with special interest groups,topic_lookup,
+T007,What is the topic of ISO 27001 control 5.7?,answered,Nr. (A): 5.7 |,Threat intelligence,topic_lookup,
+T008,What is the topic of ISO 27001 control 5.8?,answered,Nr. (A): 5.8 |,Information security in project management,topic_lookup,
+T009,What is the topic of ISO 27001 control 5.9?,answered,Nr. (A): 5.9 |,Inventory of information and other associated assets,topic_lookup,
+T010,What is the topic of ISO 27001 control 5.10?,answered,Nr. (A): 5.10 |,Acceptable use of information and other associated assets,topic_lookup,
+T011,What is the topic of ISO 27001 control 5.11?,answered,Nr. (A): 5.11 |,Return of assets,topic_lookup,
+T012,What is the topic of ISO 27001 control 5.12?,answered,Nr. (A): 5.12 |,Classification of information,topic_lookup,
+T013,What is the topic of ISO 27001 control 5.13?,answered,Nr. (A): 5.13 |,Labelling of information,topic_lookup,
+T014,What is the topic of ISO 27001 control 5.14?,answered,Nr. (A): 5.14 |,Information transfer,topic_lookup,
+T015,What is the topic of ISO 27001 control 5.15?,answered,Nr. (A): 5.15 |,Access control,topic_lookup,
+T016,What is the topic of ISO 27001 control 5.16?,answered,Nr. (A): 5.16 |,Identity management,topic_lookup,
+T017,What is the topic of ISO 27001 control 5.17?,answered,Nr. (A): 5.17 |,Authentication information,topic_lookup,
+T018,What is the topic of ISO 27001 control 5.18?,answered,Nr. (A): 5.18 |,Access rights,topic_lookup,
+T019,What is the topic of ISO 27001 control 5.19?,answered,Nr. (A): 5.19 |,Information security in supplier relationships,topic_lookup,
+T020,What is the topic of ISO 27001 control 5.20?,answered,Nr. (A): 5.20 |,Addressing information security within supplier agreements,topic_lookup,
+T021,What is the topic of ISO 27001 control 5.21?,answered,Nr. (A): 5.21 |,Managing information security in the information and communication technology (ICT) supply chain,topic_lookup,
+T022,What is the topic of ISO 27001 control 5.22?,answered,Nr. (A): 5.22 |,"Monitoring, review and change management of supplier services",topic_lookup,
+T023,What is the topic of ISO 27001 control 5.23?,answered,Nr. (A): 5.23 |,Information security for use of cloud services,topic_lookup,
+T024,What is the topic of ISO 27001 control 5.24?,answered,Nr. (A): 5.24 |,Information security incident management planning and preparation,topic_lookup,
+T025,What is the topic of ISO 27001 control 5.25?,answered,Nr. (A): 5.25 |,Assessment and decision on information security events,topic_lookup,
+T026,What is the topic of ISO 27001 control 5.26?,answered,Nr. (A): 5.26 |,Response to information security incidents,topic_lookup,
+T027,What is the topic of ISO 27001 control 5.27?,answered,Nr. (A): 5.27 |,Learning from information security incidents,topic_lookup,
+T028,What is the topic of ISO 27001 control 5.28?,answered,Nr. (A): 5.28 |,Collection of evidence,topic_lookup,
+T029,What is the topic of ISO 27001 control 5.29?,answered,Nr. (A): 5.29 |,Information security during disruption,topic_lookup,
+T030,What is the topic of ISO 27001 control 5.30?,answered,Nr. (A): 5.30 |,ICT readiness for business continuity,topic_lookup,
+T031,What is the topic of ISO 27001 control 5.31?,answered,Nr. (A): 5.31 |,"Legal, statutory, regulatory and contractual requirements",topic_lookup,
+T032,What is the topic of ISO 27001 control 5.32?,answered,Nr. (A): 5.32 |,Intellectual property rights,topic_lookup,
+T033,What is the topic of ISO 27001 control 5.33?,answered,Nr. (A): 5.33 |,Protection of records,topic_lookup,
+T034,What is the topic of ISO 27001 control 5.34?,answered,Nr. (A): 5.34 |,Privacy and protection of personal identifiable information (PII),topic_lookup,
+T035,What is the topic of ISO 27001 control 5.35?,answered,Nr. (A): 5.35 |,Independent review of information security,topic_lookup,
+T036,What is the topic of ISO 27001 control 5.36?,answered,Nr. (A): 5.36 |,"Compliance with policies, rules and standards for information security",topic_lookup,
+T037,What is the topic of ISO 27001 control 5.37?,answered,Nr. (A): 5.37 |,Documented operating procedures,topic_lookup,
+T038,What is the topic of ISO 27001 control 6.1?,answered,Nr. (A): 6.1 |,Screening,topic_lookup,
+T039,What is the topic of ISO 27001 control 6.2?,answered,Nr. (A): 6.2 |,Terms and conditions of employment,topic_lookup,
+T040,What is the topic of ISO 27001 control 6.3?,answered,Nr. (A): 6.3 |,"Information security awareness, education and training",topic_lookup,
+T041,What is the topic of ISO 27001 control 6.4?,answered,Nr. (A): 6.4 |,Disciplinary process,topic_lookup,
+T042,What is the topic of ISO 27001 control 6.5?,answered,Nr. (A): 6.5 |,Responsibilities after termination or change of employment,topic_lookup,
+T043,What is the topic of ISO 27001 control 6.6?,answered,Nr. (A): 6.6 |,Confidentiality or non-disclosure agreements,topic_lookup,
+T044,What is the topic of ISO 27001 control 6.7?,answered,Nr. (A): 6.7 |,Remote working,topic_lookup,
+T045,What is the topic of ISO 27001 control 6.8?,answered,Nr. (A): 6.8 |,Information security event reporting,topic_lookup,
+T046,What is the topic of ISO 27001 control 7.1?,answered,Nr. (A): 7.1 |,Physical security perimeters,topic_lookup,
+T047,What is the topic of ISO 27001 control 7.2?,answered,Nr. (A): 7.2 |,Physical entry,topic_lookup,
+T048,What is the topic of ISO 27001 control 7.3?,answered,Nr. (A): 7.3 |,"Securing offices, rooms and facilities",topic_lookup,
+T049,What is the topic of ISO 27001 control 7.4?,answered,Nr. (A): 7.4 |,Physical security monitoring,topic_lookup,
+T050,What is the topic of ISO 27001 control 7.5?,answered,Nr. (A): 7.5 |,Protecting against physical and environmental threats,topic_lookup,
+T051,What is the topic of ISO 27001 control 7.6?,answered,Nr. (A): 7.6 |,Working in secure areas,topic_lookup,
+T052,What is the topic of ISO 27001 control 7.7?,answered,Nr. (A): 7.7 |,Clear desk and clear screen,topic_lookup,
+T053,What is the topic of ISO 27001 control 7.8?,answered,Nr. (A): 7.8 |,Equipment siting and protection,topic_lookup,
+T054,What is the topic of ISO 27001 control 7.9?,answered,Nr. (A): 7.9 |,Security of assets off-premises,topic_lookup,
+T055,What is the topic of ISO 27001 control 7.10?,answered,Nr. (A): 7.10 |,Storage media,topic_lookup,
+T056,What is the topic of ISO 27001 control 7.11?,answered,Nr. (A): 7.11 |,Supporting utilities,topic_lookup,
+T057,What is the topic of ISO 27001 control 7.12?,answered,Nr. (A): 7.12 |,Cabling security,topic_lookup,
+T058,What is the topic of ISO 27001 control 7.13?,answered,Nr. (A): 7.13 |,Equipment maintenance,topic_lookup,
+T059,What is the topic of ISO 27001 control 7.14?,answered,Nr. (A): 7.14 |,Secure disposal or re-use of equipment,topic_lookup,
+T060,What is the topic of ISO 27001 control 8.1?,answered,Nr. (A): 8.1 |,User endpoint devices,topic_lookup,
+Q001,What does control 5.1 require?,answered,Nr. (A): 5.1 |,topic-specific,requirement_lookup,answer hint is one distinctive word of the requirement
+Q002,What does control 5.2 require?,answered,Nr. (A): 5.2 |,responsibilities,requirement_lookup,answer hint is one distinctive word of the requirement
+Q003,What does control 5.3 require?,answered,Nr. (A): 5.3 |,responsibility,requirement_lookup,answer hint is one distinctive word of the requirement
+Q004,What does control 5.4 require?,answered,Nr. (A): 5.4 |,topic-specific,requirement_lookup,answer hint is one distinctive word of the requirement
+Q005,What does control 5.5 require?,answered,Nr. (A): 5.5 |,organization,requirement_lookup,answer hint is one distinctive word of the requirement
+Q006,What does control 5.6 require?,answered,Nr. (A): 5.6 |,organization,requirement_lookup,answer hint is one distinctive word of the requirement
+Q007,What does control 5.7 require?,answered,Nr. (A): 5.7 |,intelligence,requirement_lookup,answer hint is one distinctive word of the requirement
+Q008,What does control 5.8 require?,answered,Nr. (A): 5.8 |,integrated,requirement_lookup,answer hint is one distinctive word of the requirement
+Q009,What does control 5.9 require?,answered,Nr. (A): 5.9 |,associated,requirement_lookup,answer hint is one distinctive word of the requirement
+Q010,What does control 5.10 require?,answered,Nr. (A): 5.10 |,implemented,requirement_lookup,answer hint is one distinctive word of the requirement
+Q011,What does control 5.11 require?,answered,Nr. (A): 5.11 |,organization,requirement_lookup,answer hint is one distinctive word of the requirement
+Q012,What does control 5.12 require?,answered,Nr. (A): 5.12 |,confidentiality,requirement_lookup,answer hint is one distinctive word of the requirement
+Q013,What does control 5.13 require?,answered,Nr. (A): 5.13 |,classification,requirement_lookup,answer hint is one distinctive word of the requirement
+Q014,What does control 5.14 require?,answered,Nr. (A): 5.14 |,organization,requirement_lookup,answer hint is one distinctive word of the requirement
+Q015,What does control 5.15 require?,answered,Nr. (A): 5.15 |,requirements,requirement_lookup,answer hint is one distinctive word of the requirement
+Q016,What does control 5.16 require?,answered,Nr. (A): 5.16 |,identities,requirement_lookup,answer hint is one distinctive word of the requirement
+Q017,What does control 5.17 require?,answered,Nr. (A): 5.17 |,authentication,requirement_lookup,answer hint is one distinctive word of the requirement
+Q018,What does control 5.18 require?,answered,Nr. (A): 5.18 |,topic-specific,requirement_lookup,answer hint is one distinctive word of the requirement
+Q019,What does control 5.19 require?,answered,Nr. (A): 5.19 |,implemented,requirement_lookup,answer hint is one distinctive word of the requirement
+Q020,What does control 5.20 require?,answered,Nr. (A): 5.20 |,requirements,requirement_lookup,answer hint is one distinctive word of the requirement
+Q021,What does control 5.21 require?,answered,Nr. (A): 5.21 |,implemented,requirement_lookup,answer hint is one distinctive word of the requirement
+Q022,What does control 5.22 require?,answered,Nr. (A): 5.22 |,organization,requirement_lookup,answer hint is one distinctive word of the requirement
+Q023,What does control 5.23 require?,answered,Nr. (A): 5.23 |,organization,requirement_lookup,answer hint is one distinctive word of the requirement
+Q024,What does control 5.24 require?,answered,Nr. (A): 5.24 |,responsibilities,requirement_lookup,answer hint is one distinctive word of the requirement
+Q025,What does control 5.25 require?,answered,Nr. (A): 5.25 |,organization,requirement_lookup,answer hint is one distinctive word of the requirement
+Q026,What does control 5.26 require?,answered,Nr. (A): 5.26 |,accordance,requirement_lookup,answer hint is one distinctive word of the requirement
+Q027,What does control 5.27 require?,answered,Nr. (A): 5.27 |,strengthen,requirement_lookup,answer hint is one distinctive word of the requirement
+Q028,What does control 5.28 require?,answered,Nr. (A): 5.28 |,identification,requirement_lookup,answer hint is one distinctive word of the requirement
+Q029,What does control 5.29 require?,answered,Nr. (A): 5.29 |,organization,requirement_lookup,answer hint is one distinctive word of the requirement
+Q030,What does control 5.30 require?,answered,Nr. (A): 5.30 |,requirements,requirement_lookup,answer hint is one distinctive word of the requirement
+Q031,What does control 5.31 require?,answered,Nr. (A): 5.31 |,requirements,requirement_lookup,answer hint is one distinctive word of the requirement
+Q032,What does control 5.32 require?,answered,Nr. (A): 5.32 |,organization,requirement_lookup,answer hint is one distinctive word of the requirement
+Q033,What does control 5.33 require?,answered,Nr. (A): 5.33 |,falsification,requirement_lookup,answer hint is one distinctive word of the requirement
+Q034,What does control 5.34 require?,answered,Nr. (A): 5.34 |,organization,requirement_lookup,answer hint is one distinctive word of the requirement
+Q035,What does control 5.35 require?,answered,Nr. (A): 5.35 |,implementation,requirement_lookup,answer hint is one distinctive word of the requirement
+Q036,What does control 5.36 require?,answered,Nr. (A): 5.36 |,topic-specific,requirement_lookup,answer hint is one distinctive word of the requirement
+Q037,What does control 5.37 require?,answered,Nr. (A): 5.37 |,procedures,requirement_lookup,answer hint is one distinctive word of the requirement
+Q038,What does control 6.1 require?,answered,Nr. (A): 6.1 |,classification,requirement_lookup,answer hint is one distinctive word of the requirement
+Q039,What does control 6.2 require?,answered,Nr. (A): 6.2 |,responsibilities,requirement_lookup,answer hint is one distinctive word of the requirement
+Q040,What does control 6.3 require?,answered,Nr. (A): 6.3 |,topic-specific,requirement_lookup,answer hint is one distinctive word of the requirement
+Q041,What does control 6.4 require?,answered,Nr. (A): 6.4 |,disciplinary,requirement_lookup,answer hint is one distinctive word of the requirement
+Q042,What does control 6.5 require?,answered,Nr. (A): 6.5 |,responsibilities,requirement_lookup,answer hint is one distinctive word of the requirement
+Q043,What does control 6.6 require?,answered,Nr. (A): 6.6 |,Confidentiality,requirement_lookup,answer hint is one distinctive word of the requirement
+Q044,What does control 6.7 require?,answered,Nr. (A): 6.7 |,organization,requirement_lookup,answer hint is one distinctive word of the requirement
+Q045,What does control 6.8 require?,answered,Nr. (A): 6.8 |,organization,requirement_lookup,answer hint is one distinctive word of the requirement
+Q046,What does control 7.1 require?,answered,Nr. (A): 7.1 |,perimeters,requirement_lookup,answer hint is one distinctive word of the requirement
+Q047,What does control 7.2 require?,answered,Nr. (A): 7.2 |,appropriate,requirement_lookup,answer hint is one distinctive word of the requirement
+Q048,What does control 7.3 require?,answered,Nr. (A): 7.3 |,implemented,requirement_lookup,answer hint is one distinctive word of the requirement
+Q049,What does control 7.4 require?,answered,Nr. (A): 7.4 |,continuously,requirement_lookup,answer hint is one distinctive word of the requirement
+Q050,What does control 7.5 require?,answered,Nr. (A): 7.5 |,infrastructure,requirement_lookup,answer hint is one distinctive word of the requirement
+Q051,What does control 7.6 require?,answered,Nr. (A): 7.6 |,implemented,requirement_lookup,answer hint is one distinctive word of the requirement
+Q052,What does control 7.7 require?,answered,Nr. (A): 7.7 |,appropriately,requirement_lookup,answer hint is one distinctive word of the requirement
+Q053,What does control 7.8 require?,answered,Nr. (A): 7.8 |,Equipment,requirement_lookup,answer hint is one distinctive word of the requirement
+Q054,What does control 7.9 require?,answered,Nr. (A): 7.9 |,protected,requirement_lookup,answer hint is one distinctive word of the requirement
+Q055,What does control 7.10 require?,answered,Nr. (A): 7.10 |,transportation,requirement_lookup,answer hint is one distinctive word of the requirement
+Q056,What does control 7.11 require?,answered,Nr. (A): 7.11 |,disruptions,requirement_lookup,answer hint is one distinctive word of the requirement
+Q057,What does control 7.12 require?,answered,Nr. (A): 7.12 |,interception,requirement_lookup,answer hint is one distinctive word of the requirement
+Q058,What does control 7.13 require?,answered,Nr. (A): 7.13 |,confidentiality,requirement_lookup,answer hint is one distinctive word of the requirement
+Q059,What does control 7.14 require?,answered,Nr. (A): 7.14 |,overwritten,requirement_lookup,answer hint is one distinctive word of the requirement
+Q060,What does control 8.1 require?,answered,Nr. (A): 8.1 |,accessible,requirement_lookup,answer hint is one distinctive word of the requirement
+I001,Has control 5.1 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I002,Has control 5.3 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I003,Has control 5.5 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I004,Has control 5.7 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I005,Has control 5.9 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I006,Has control 5.11 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I007,Has control 5.13 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I008,Has control 5.15 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I009,Has control 5.17 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I010,Has control 5.19 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I011,Has control 5.21 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I012,Has control 5.23 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I013,Has control 5.25 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I014,Has control 5.27 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I015,Has control 5.29 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I016,Has control 5.31 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I017,Has control 5.33 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I018,Has control 5.35 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I019,Has control 5.37 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I020,Has control 6.2 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I021,Has control 6.4 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I022,Has control 6.6 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I023,Has control 6.8 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I024,Has control 7.2 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I025,Has control 7.4 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I026,Has control 7.6 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I027,Has control 7.8 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I028,Has control 7.10 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I029,Has control 7.12 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template
+I030,Has control 7.14 been implemented in our organisation?,not_found,,,blank_implementation,Implemented cell is blank in the template

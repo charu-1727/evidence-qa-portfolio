@@ -1,0 +1,56 @@
+{
+  "stamp": "20260929-110118",
+  "provider": "ollama",
+  "model": "qwen3:8b",
+  "label": "MacBook Pro, qwen3:8b, conc 1, prompt v2.2, SoA validation",
+  "prompt_version": "v2.2",
+  "concurrency": 1,
+  "local": true,
+  "sets": {
+    "soa_workload_150": {
+      "kind": "workload",
+      "questions": 150,
+      "pass": 96,
+      "answerable": 120,
+      "answerable_pass": 66,
+      "answer_rate": "66/120",
+      "answer_correct": 66,
+      "citation_correct": 66,
+      "citation_precision_mean": 1.0,
+      "unanswerable": 30,
+      "abstain_correct": 30,
+      "hallucinated_answers": 0,
+      "retrieval_recall@6": "120/120",
+      "failure_stages": {
+        "false_abstain": 54
+      },
+      "errors": 0,
+      "latency_p50_ms": 4584,
+      "latency_p95_ms": 5916,
+      "wall_seconds": 691.8,
+      "throughput_qps": 0.217,
+      "concurrency": 1,
+      "unique_questions": 150
+    }
+  },
+  "overall": {
+    "questions": 150,
+    "pass": 96,
+    "answerable": 120,
+    "answerable_pass": 66,
+    "answer_rate": "66/120",
+    "answer_correct": 66,
+    "citation_correct": 66,
+    "citation_precision_mean": 1.0,
+    "unanswerable": 30,
+    "abstain_correct": 30,
+    "hallucinated_answers": 0,
+    "retrieval_recall@6": "120/120",
+    "failure_stages": {
+      "false_abstain": 54
+    },
+    "errors": 0,
+    "latency_p50_ms": 4584,
+    "latency_p95_ms": 5916
+  }
+}

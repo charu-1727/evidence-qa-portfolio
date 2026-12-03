@@ -1,0 +1,4 @@
+question_id,question,expected_status,gold_evidence,expected_answer,category,notes
+N01,What are the six CSF Core Functions?,answered,GOVERN||Govern,Govern|Identify|Protect|Detect|Respond|Recover,list,Optional: place NIST.CSWP.29.pdf in sample_data/
+N02,What does the GOVERN Function cover?,answered,risk management strategy,risk management strategy,fact,
+N03,Has my company implemented all six Functions?,not_found,,,abstention,A framework is not evidence of implementation

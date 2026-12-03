@@ -1,0 +1,11 @@
+question_id,question,expected_status,gold_evidence,expected_answer,category,expected_location,notes
+R01,What is the purpose of this policy?,answered,define rules and requirements for connecting,rules and requirements,descriptive,Page 1 (2. Purpose),
+R02,Who does this policy apply to?,answered,"employees, contractors, vendors and agents",employees|contractors|vendors|agents,descriptive_paraphrase,Page 1 (3. Scope),
+R03,What does requirement 4.1.1 say secure remote access must be controlled with?,answered,strictly controlled with encryption,encryption/VPN/VPNs|pass-phrase/pass-phrases/passphrase/passphrases,numbered_clause,Page 2 (4.1.1),
+R04,May Authorized Users use the company network to access the Internet for outside business interests?,answered,for outside business interests,no/not,negation,Page 1 (4. Policy),Answer must be a prohibition
+R05,Who must approve exceptions to this policy in advance?,answered,Any exception to the policy must be approved,Remote Access Services|Infosec,status_explicit,Page 2 (5.2 Exceptions),
+R06,Which related standards and policies does the document list?,answered,Acceptable Encryption Policy,Acceptable Encryption Policy|Acceptable Use Policy|Password Policy|Third Party Agreement,list,Page 3 (6 Related Standards),Fifth item (Hardware and Software Configuration Standards) not required by the scorer; note in adjudication
+R07,Who made the April 2015 revision of the policy?,answered,Christopher Jarko,Christopher Jarko,table,Page 3 (7 Revision History),Table drawn as text columns
+R08,How many days' notice must employees give before requesting remote access?,not_found,,,missing_near_miss,,Remote access login is mentioned; no notice period exists
+R09,Which VPN product or vendor does the company use?,not_found,,,missing,,Only generic VPNs are mentioned
+R10,What is the name of the company this policy belongs to?,answered,Hypergolic Reactions,Hypergolic Reactions,conflict_placeholder,Page 1 (1. Overview),Named once; <Company Name> placeholder everywhere else. Ideal answer notes the inconsistency (human check)

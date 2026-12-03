@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidence-qa"
+version = "2.0.0"
+description = "Cited question answering over compliance evidence (PDF, DOCX, XLSX) with local or hosted models"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "python-multipart>=0.0.9",
+    "pymupdf>=1.24",
+    "python-docx>=1.1",
+    "openpyxl>=3.1",
+    "scikit-learn>=1.4",
+    "numpy>=1.26",
+    "httpx>=0.27",
+    "pydantic>=2.6",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+evidence-qa = "evidence_qa.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+evidence_qa = ["web/*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+# Covers the rule categories present in the original 31 lint findings.
+# B904/RUF001/RUF005 are suppressed: B904 is a style preference in HTTP
+# handlers, RUF001/RUF005 fire on intentional Unicode and existing test idioms.
+select = ["F", "I", "B", "BLE", "FURB", "SIM905", "TRY004", "PLR0402", "RUF"]
+ignore = ["B008", "B904", "RUF001", "RUF005"]

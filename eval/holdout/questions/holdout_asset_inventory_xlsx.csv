@@ -1,0 +1,11 @@
+question_id,question,expected_status,gold_evidence,expected_answer,category,expected_location,notes
+A01,How must Highly Confidential information be transmitted?,answered,Encrypted transmission required via secure channels,encrypt/encrypted/encryption,table_matrix,"Sheet 'Classification Table', row 8 (C8)",Row = Transmission; column = Highly Confidential
+A02,How should Internal Use Only documents be disposed of?,answered,Can be discarded in regular waste after review,regular waste,table_matrix,"Sheet 'Classification Table', row 10 (E10)",
+A03,Does Public information require any special backup?,answered,No special backup requirements,no,negation,"Sheet 'Classification Table', row 11 (F11)",
+A04,What classification is assigned to the Reputation asset?,answered,Reputation,Highly Confidential,status_explicit,"Sheet 'Asset Inventory ', row 7 (E7)",
+A05,What classification is assigned to Customer Medical Records?,not_found,,,status_blank,,Row 14 has only the asset name; world knowledge would say Highly Confidential
+A06,What is the value (criticality) of the Reputation asset?,answered,Reputation,Low,status_explicit,"Sheet 'Asset Inventory ', row 7 (F7)",Counter-intuitive value (Low)
+A07,What does a Medium value (criticality) mean?,answered,organization can still function without it,still function,descriptive,"Sheet 'Value table', row 7",
+A08,Which assets are listed under Human Resources?,answered,Social Security Details||Driving License Details||Employee Business Contacts,Social Security|Driving License|Business Contacts,list_grouped_rows,"Sheet 'Asset Inventory ', rows 19-21",Group heading HUMAN RESOURCES is a separate merged row above the assets
+A09,When was the Reputation asset last updated?,not_found,,,status_placeholder,,Last Updated cell is the placeholder [dd/mm/yy]
+A10,What is the retention period for Confidential information?,not_found,,,missing_near_miss,,Storage/Disposal rows exist; no retention period
